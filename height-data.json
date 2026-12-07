@@ -1,0 +1,84 @@
+{
+  "cycle": "August 2021\u2013August 2023",
+  "ageMin": 18,
+  "ageMax": 24,
+  "weight": "WTMEC2YR",
+  "heightVariable": "BMXHT",
+  "joinKey": "SEQN",
+  "method": "Sum of examination weights for observed heights at or above the threshold, divided by weights for all nonmissing heights; separately by source sex category. Ages 18\u201324 at screening; positive examination weights only. No variance estimates or confidence intervals are calculated.",
+  "limitations": "U.S. national proxy, not USC students. Not conditioned on religion, race, enrollment, availability, or attraction. Small subgroups and sampling error limit precision. Missing heights are excluded without imputation.",
+  "sources": {
+    "BMX_L.xpt": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+    "DEMO_L.xpt": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt"
+  },
+  "sha256": {
+    "BMX_L.xpt": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170",
+    "DEMO_L.xpt": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+  },
+  "groups": {
+    "male": {
+      "examined": 281,
+      "sampleSize": 277,
+      "missingHeight": 4,
+      "shares": {
+        "54": 1.0,
+        "55": 1.0,
+        "56": 1.0,
+        "57": 1.0,
+        "58": 1.0,
+        "59": 1.0,
+        "60": 0.9960747516309706,
+        "61": 0.9960747516309706,
+        "62": 0.9960747516309706,
+        "63": 0.9863635995810341,
+        "64": 0.948247698551087,
+        "65": 0.9219850184127457,
+        "66": 0.8935758213021441,
+        "67": 0.8078208605883171,
+        "68": 0.6477332279549474,
+        "69": 0.5505129388189037,
+        "70": 0.3803876139699617,
+        "71": 0.2961413771028089,
+        "72": 0.21523002548946596,
+        "73": 0.11831354825380974,
+        "74": 0.05833733814217921,
+        "75": 0.025941748824728217,
+        "76": 0.016596096258298738,
+        "77": 0.009511378627959616,
+        "78": 0.0
+      }
+    },
+    "female": {
+      "examined": 298,
+      "sampleSize": 287,
+      "missingHeight": 11,
+      "shares": {
+        "54": 1.0,
+        "55": 1.0,
+        "56": 1.0,
+        "57": 1.0,
+        "58": 1.0,
+        "59": 0.9869118679260972,
+        "60": 0.9519546245415275,
+        "61": 0.8851659402408045,
+        "62": 0.8023758932663613,
+        "63": 0.6821078892472908,
+        "64": 0.5529478361783394,
+        "65": 0.4011610455594797,
+        "66": 0.2691639738300811,
+        "67": 0.17651960058490204,
+        "68": 0.08442576024369476,
+        "69": 0.036012168184235235,
+        "70": 0.008269413443063547,
+        "71": 0.0034406077954928895,
+        "72": 0.0,
+        "73": 0.0,
+        "74": 0.0,
+        "75": 0.0,
+        "76": 0.0,
+        "77": 0.0,
+        "78": 0.0
+      }
+    }
+  }
+}

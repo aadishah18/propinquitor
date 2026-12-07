@@ -1,0 +1,28 @@
+{
+  "institution": "University of Southern California",
+  "period": "Fall 2025",
+  "retrieved": "2026-12-01",
+  "total": 20768,
+  "maleTotal": 9920,
+  "femaleTotal": 10848,
+  "source": "https://oir.usc.edu/wp-content/uploads/sites/3/2026/06/USC-IPEDS-Fall-Enrollment-2025-26.pdf#page=5",
+  "sourceTitle": "USC IPEDS Fall Enrollment 2025–26, page 5",
+  "population": "All credit-enrolled undergraduates, full-time and part-time, degree-seeking and non-degree-seeking, at the fall reporting date in 2025.",
+  "method": "Transcribed from the grand-total column of page 5; checked against full-time and part-time subtotals on pages 3 and 4. Race categories are for non-Hispanic students; Hispanic/Latino includes any race. Nonresidents are reported separately, so their race is not available in this table. Source reports male and female sex categories only; these do not describe every gender identity.",
+  "groups": [
+    {"id":"nonresident", "label":"U.S. nonresident", "male":1536, "female":1624, "type":"reporting"},
+    {"id":"hispanic", "label":"Hispanic / Latino", "male":1781, "female":2256, "type":"race"},
+    {"id":"aian", "label":"American Indian or Alaska Native", "male":15, "female":17, "type":"race"},
+    {"id":"asian", "label":"Asian", "male":2357, "female":2437, "type":"race"},
+    {"id":"black", "label":"Black or African American", "male":527, "female":839, "type":"race"},
+    {"id":"nhpi", "label":"Native Hawaiian or other Pacific Islander", "male":26, "female":18, "type":"race"},
+    {"id":"white", "label":"White", "male":2495, "female":2468, "type":"race"},
+    {"id":"multiracial", "label":"Two or more races", "male":635, "female":705, "type":"race"},
+    {"id":"unknown", "label":"Race and ethnicity unknown", "male":548, "female":484, "type":"reporting"}
+  ],
+  "jewish": {
+    "source":"https://www.hillel.org/college/university-of-southern-california/",
+    "estimate":2000, "profileDenominator":21000, "defaultPercent":9.5,
+    "method":"Hillel publishes 2,000 Jewish undergraduates and a rounded 9.5% of 21,000. The calculator transfers the published rounded 9.5% to the IPEDS population, so it does not exactly reproduce 2,000. Date and estimation methodology are not established. Applying this share to demographic subgroups assumes the same proportion within each selected subgroup."
+  }
+}
